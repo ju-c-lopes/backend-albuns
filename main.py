@@ -14,9 +14,11 @@ app = FastAPI()
 # Configuração do Middleware CORS para permitir requisições de qualquer origem
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["https://ju-c-lopes.github.io/"],
+    allow_origins=[
+        "https://ju-c-lopes.github.io"
+    ],
     allow_credentials=True,
-    allow_methods=["*"],
+    allow_methods=["GET"],
     allow_headers=["*"],
 )
 
